@@ -1,0 +1,119 @@
+@import "tailwindcss";
+
+/* Akshar classroom palette: quiet teacher canvas, teal actions, warm reader paper. */
+:root {
+  --background: #f8faf9;
+  --accent-wash: #e7f7f3;
+  --surface-raised: #ffffff;
+  --surface: #ffffff;
+  --foreground: #00201e;
+  --primary: #0f766e;
+  --primary-dark: #005c55;
+  --on-primary-soft: #a3faef;
+  --chip: #e7f7f3;
+  --chip-ink: #141e18;
+  --warm: #f5edcf;
+  --warm-ink: #201c02;
+  --read-page: #fffbeb;
+  --sentence-tint: #fef3c7;
+  --highlight-word: #86efac;
+  --mark-right: #15803d;
+  --mark-partly: #b45309;
+  --mark-notyet: #b91c1c;
+  --muted: #3e4947;
+  --line: #d0ded9;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-accent-wash: var(--accent-wash);
+  --color-surface: var(--surface);
+  --color-on-primary-soft: var(--on-primary-soft);
+  --color-chip: var(--chip);
+  --color-chip-ink: var(--chip-ink);
+  --color-warm: var(--warm);
+  --color-warm-ink: var(--warm-ink);
+  --color-foreground: var(--foreground);
+  --color-primary: var(--primary);
+  --color-primary-dark: var(--primary-dark);
+  --color-read-page: var(--read-page);
+  --color-sentence-tint: var(--sentence-tint);
+  --color-highlight-word: var(--highlight-word);
+  --color-mark-right: var(--mark-right);
+  --color-mark-partly: var(--mark-partly);
+  --color-mark-notyet: var(--mark-notyet);
+  --color-muted: var(--muted);
+  --color-line: var(--line);
+  --font-sans: "Noto Sans Telugu Variable", "Inter Variable", system-ui, sans-serif;
+  --font-latin: "Inter Variable", system-ui, sans-serif;
+  --text-page-title: 1.625rem;
+  --text-page-title--line-height: 1.45;
+  --text-reader-title: 2rem;
+  --text-reader-title--line-height: 1.45;
+  --spacing-tap: 3rem;
+  --spacing-answer: 4rem;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+  line-height: 1.6;
+}
+
+:focus-visible {
+  outline: 3px solid var(--primary-dark);
+  outline-offset: 2px;
+}
+
+/* Story text: 30px on phones, 42px on tablets, line height 1.8. */
+.story-text {
+  font-size: calc(30px * var(--reader-scale, 1));
+  line-height: 1.8;
+  font-weight: 600;
+}
+@media (min-width: 768px) {
+  .story-text {
+    font-size: calc(42px * var(--reader-scale, 1));
+  }
+}
+
+/* Print: only the .print-sheet is shown. Page size is set by the page itself. */
+@media print {
+  body * {
+    visibility: hidden;
+  }
+  .print-sheet,
+  .print-sheet * {
+    visibility: visible;
+  }
+  .print-sheet {
+    position: absolute;
+    inset: 0;
+    padding: 0 !important;
+  }
+  .no-print {
+    display: none !important;
+  }
+  .story-text {
+    font-size: 26px;
+  }
+}
+
+/* A short entry cue for a new sentence without moving the control targets. */
+@keyframes lesson-enter {
+  from { opacity: 0.5; transform: translateY(4px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+.lesson-enter { animation: lesson-enter 180ms ease-out both; }
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}

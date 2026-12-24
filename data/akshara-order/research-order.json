@@ -1,0 +1,147 @@
+{
+  "id": "research-v0",
+  "name": "Research order (7 steps)",
+  "status": "draft",
+  "source": "Team research notes: frequent simple aksharas first, never chart order; అ ఆ with ప డ వ ర క జ ల మ త first, doubled consonants at step 6. Steps 2-5 and 7 are an AI assistant's fill-in following that rule.",
+  "notes": "DRAFT. Needs a Telugu teacher's check. Edit freely: the engine reads whatever is in steps. Each step lists only the parts first taught there; the engine accumulates.",
+  "steps": [
+    {
+      "step": 1,
+      "label": "అ ఆ and the nine most frequent consonants",
+      "parts": [
+        "V:అ",
+        "V:ఆ",
+        "C:ప",
+        "C:డ",
+        "C:వ",
+        "C:ర",
+        "C:క",
+        "C:జ",
+        "C:ల",
+        "C:మ",
+        "C:త"
+      ]
+    },
+    {
+      "step": 2,
+      "label": "More frequent consonants",
+      "parts": [
+        "C:న",
+        "C:ట",
+        "C:గ",
+        "C:స",
+        "C:బ",
+        "C:హ",
+        "C:ద",
+        "C:చ",
+        "C:య"
+      ]
+    },
+    {
+      "step": 3,
+      "label": "Remaining consonants (aspirates, retroflex, sibilants)",
+      "parts": [
+        "C:ఖ",
+        "C:ఘ",
+        "C:ఙ",
+        "C:ఛ",
+        "C:ఝ",
+        "C:ఞ",
+        "C:ఠ",
+        "C:ఢ",
+        "C:ణ",
+        "C:థ",
+        "C:ధ",
+        "C:ఫ",
+        "C:భ",
+        "C:శ",
+        "C:ష",
+        "C:ళ"
+      ]
+    },
+    {
+      "step": 4,
+      "label": "Short and long ఇ ఈ ఉ ఊ with their signs",
+      "parts": [
+        "V:ఇ",
+        "V:ఈ",
+        "V:ఉ",
+        "V:ఊ",
+        "S:ా",
+        "S:ి",
+        "S:ీ",
+        "S:ు",
+        "S:ూ"
+      ]
+    },
+    {
+      "step": 5,
+      "label": "ఎ ఏ ఐ ఒ ఓ ఔ ఋ with signs, sunna and visarga",
+      "parts": [
+        "V:ఎ",
+        "V:ఏ",
+        "V:ఐ",
+        "V:ఒ",
+        "V:ఓ",
+        "V:ఔ",
+        "V:ఋ",
+        "S:ె",
+        "S:ే",
+        "S:ై",
+        "S:ొ",
+        "S:ో",
+        "S:ౌ",
+        "S:ృ",
+        "M:ం",
+        "M:ః"
+      ]
+    },
+    {
+      "step": 6,
+      "label": "Doubled consonants (vattu), e.g. మ్మ ల్ల త్త",
+      "parts": [
+        "H:మ",
+        "H:ల",
+        "H:త",
+        "H:క",
+        "H:ద",
+        "H:న",
+        "H:ట",
+        "H:ప",
+        "H:గ",
+        "H:బ",
+        "H:డ",
+        "H:వ",
+        "H:చ",
+        "H:జ"
+      ]
+    },
+    {
+      "step": 7,
+      "label": "Other conjunct consonants and chandrabindu",
+      "parts": [
+        "H:ఖ",
+        "H:ఘ",
+        "H:ఙ",
+        "H:ఛ",
+        "H:ఝ",
+        "H:ఞ",
+        "H:ఠ",
+        "H:ఢ",
+        "H:ణ",
+        "H:థ",
+        "H:ధ",
+        "H:ఫ",
+        "H:భ",
+        "H:య",
+        "H:ర",
+        "H:శ",
+        "H:ష",
+        "H:స",
+        "H:హ",
+        "H:ళ",
+        "M:ఁ"
+      ]
+    }
+  ]
+}

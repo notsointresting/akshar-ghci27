@@ -1,0 +1,514 @@
+{
+  "version": 1,
+  "source": "Hand-written starter list for the Akshara project plus 50 common child words and 6 heart words checked by a Telugu speaker on the team (from జాబిలి - 1, Telangana SCERT, 2019–20). Entries with reviewed: false still need a native Telugu speaker's check.",
+  "licence": "CC0-1.0 (project-authored). Lists imported later keep their own licence in their own file.",
+  "words": [
+    {
+      "text": "అమ్మ",
+      "gloss": "mother",
+      "reviewed": true
+    },
+    {
+      "text": "నాన్న",
+      "gloss": "father",
+      "reviewed": false
+    },
+    {
+      "text": "అక్క",
+      "gloss": "elder sister",
+      "reviewed": true
+    },
+    {
+      "text": "అన్న",
+      "gloss": "elder brother",
+      "reviewed": false
+    },
+    {
+      "text": "తాత",
+      "gloss": "grandfather",
+      "reviewed": true
+    },
+    {
+      "text": "పాప",
+      "gloss": "little girl",
+      "reviewed": true
+    },
+    {
+      "text": "కమల",
+      "gloss": "Kamala (name)",
+      "reviewed": false
+    },
+    {
+      "text": "రాము",
+      "gloss": "Ramu (name)",
+      "reviewed": false
+    },
+    {
+      "text": "ఆవు",
+      "gloss": "cow",
+      "reviewed": true
+    },
+    {
+      "text": "చేప",
+      "gloss": "fish",
+      "reviewed": true
+    },
+    {
+      "text": "పాలు",
+      "gloss": "milk",
+      "reviewed": false
+    },
+    {
+      "text": "నీరు",
+      "gloss": "water",
+      "reviewed": false
+    },
+    {
+      "text": "ఇల్లు",
+      "gloss": "house",
+      "reviewed": true
+    },
+    {
+      "text": "బడి",
+      "gloss": "school",
+      "reviewed": false
+    },
+    {
+      "text": "పుస్తకం",
+      "gloss": "book",
+      "reviewed": false
+    },
+    {
+      "text": "పండు",
+      "gloss": "fruit",
+      "reviewed": false
+    },
+    {
+      "text": "చెట్టు",
+      "gloss": "tree",
+      "reviewed": false
+    },
+    {
+      "text": "పక్షి",
+      "gloss": "bird",
+      "reviewed": false
+    },
+    {
+      "text": "కుక్క",
+      "gloss": "dog",
+      "reviewed": false
+    },
+    {
+      "text": "పిల్లి",
+      "gloss": "cat",
+      "reviewed": false
+    },
+    {
+      "text": "చేయి",
+      "gloss": "hand",
+      "reviewed": false
+    },
+    {
+      "text": "కన్ను",
+      "gloss": "eye",
+      "reviewed": false
+    },
+    {
+      "text": "ముక్కు",
+      "gloss": "nose",
+      "reviewed": false
+    },
+    {
+      "text": "నోరు",
+      "gloss": "mouth",
+      "reviewed": false
+    },
+    {
+      "text": "చెవి",
+      "gloss": "ear",
+      "reviewed": false
+    },
+    {
+      "text": "బంతి",
+      "gloss": "ball",
+      "reviewed": false
+    },
+    {
+      "text": "పువ్వు",
+      "gloss": "flower",
+      "reviewed": false
+    },
+    {
+      "text": "నది",
+      "gloss": "river",
+      "reviewed": false
+    },
+    {
+      "text": "పడవ",
+      "gloss": "boat",
+      "reviewed": true
+    },
+    {
+      "text": "మామిడి",
+      "gloss": "mango",
+      "reviewed": false
+    },
+    {
+      "text": "అరటి",
+      "gloss": "banana",
+      "reviewed": false
+    },
+    {
+      "text": "వాన",
+      "gloss": "rain",
+      "reviewed": true
+    },
+    {
+      "text": "ఎండ",
+      "gloss": "sun heat",
+      "reviewed": false
+    },
+    {
+      "text": "చంద్రుడు",
+      "gloss": "moon",
+      "reviewed": false
+    },
+    {
+      "text": "సూర్యుడు",
+      "gloss": "sun",
+      "reviewed": false
+    },
+    {
+      "text": "రాత్రి",
+      "gloss": "night",
+      "reviewed": false
+    },
+    {
+      "text": "అడవి",
+      "gloss": "forest",
+      "reviewed": true
+    },
+    {
+      "text": "పులి",
+      "gloss": "tiger",
+      "reviewed": true
+    },
+    {
+      "text": "ఏనుగు",
+      "gloss": "elephant",
+      "reviewed": true
+    },
+    {
+      "text": "గుర్రం",
+      "gloss": "horse",
+      "reviewed": false
+    },
+    {
+      "text": "కోడి",
+      "gloss": "hen",
+      "reviewed": false
+    },
+    {
+      "text": "గుడ్డు",
+      "gloss": "egg",
+      "reviewed": false
+    },
+    {
+      "text": "రోడ్డు",
+      "gloss": "road",
+      "reviewed": false
+    },
+    {
+      "text": "బస్సు",
+      "gloss": "bus",
+      "reviewed": false
+    },
+    {
+      "text": "పాఠం",
+      "gloss": "lesson",
+      "reviewed": false
+    },
+    {
+      "text": "కలం",
+      "gloss": "pen",
+      "reviewed": false
+    },
+    {
+      "text": "గడియారం",
+      "gloss": "clock",
+      "reviewed": false
+    },
+    {
+      "text": "దారి",
+      "gloss": "path",
+      "reviewed": false
+    },
+    {
+      "text": "తల",
+      "gloss": "head",
+      "reviewed": true
+    },
+    {
+      "text": "కాలు",
+      "gloss": "leg",
+      "reviewed": false
+    },
+    {
+      "text": "ఉంది",
+      "gloss": "is / there is",
+      "heart": true,
+      "reviewed": true
+    },
+    {
+      "text": "ఇది",
+      "gloss": "this",
+      "heart": true,
+      "reviewed": false
+    },
+    {
+      "text": "అది",
+      "gloss": "that",
+      "heart": true,
+      "reviewed": false
+    },
+    {
+      "text": "ఇవి",
+      "gloss": "these",
+      "heart": true,
+      "reviewed": false
+    },
+    {
+      "text": "అవి",
+      "gloss": "those",
+      "heart": true,
+      "reviewed": true
+    },
+    {
+      "text": "ఒక",
+      "gloss": "a / one",
+      "heart": true,
+      "reviewed": true
+    },
+    {
+      "text": "ఈ",
+      "gloss": "this (adj)",
+      "heart": true,
+      "reviewed": false
+    },
+    {
+      "text": "ఆ",
+      "gloss": "that (before a noun)",
+      "heart": true,
+      "reviewed": true
+    },
+    {
+      "text": "లేదు",
+      "gloss": "is not",
+      "heart": true,
+      "reviewed": false
+    },
+    {
+      "text": "ఉన్నారు",
+      "gloss": "are (they)",
+      "heart": true,
+      "reviewed": false
+    },
+    {
+      "text": "తబల",
+      "gloss": "tabla drum",
+      "reviewed": true
+    },
+    {
+      "text": "పిల్లలు",
+      "gloss": "children",
+      "reviewed": true
+    },
+    {
+      "text": "ఆట",
+      "gloss": "game",
+      "reviewed": true
+    },
+    {
+      "text": "ఉంగరం",
+      "gloss": "ring",
+      "reviewed": true
+    },
+    {
+      "text": "శనగ",
+      "gloss": "chickpea",
+      "reviewed": true
+    },
+    {
+      "text": "జడ",
+      "gloss": "braid",
+      "reviewed": true
+    },
+    {
+      "text": "దండ",
+      "gloss": "garland",
+      "reviewed": true
+    },
+    {
+      "text": "వడ",
+      "gloss": "savoury fritter",
+      "reviewed": true
+    },
+    {
+      "text": "ఈక",
+      "gloss": "feather",
+      "reviewed": true
+    },
+    {
+      "text": "మంచం",
+      "gloss": "cot",
+      "reviewed": true
+    },
+    {
+      "text": "కంచం",
+      "gloss": "plate",
+      "reviewed": true
+    },
+    {
+      "text": "చిలుక",
+      "gloss": "parrot",
+      "reviewed": true
+    },
+    {
+      "text": "ఒకటి",
+      "gloss": "one",
+      "reviewed": true
+    },
+    {
+      "text": "ఓడ",
+      "gloss": "ship",
+      "reviewed": true
+    },
+    {
+      "text": "టమాట",
+      "gloss": "tomato",
+      "reviewed": true
+    },
+    {
+      "text": "జామకాయ",
+      "gloss": "guava",
+      "reviewed": true
+    },
+    {
+      "text": "వంకాయ",
+      "gloss": "brinjal",
+      "reviewed": true
+    },
+    {
+      "text": "పాట",
+      "gloss": "song",
+      "reviewed": true
+    },
+    {
+      "text": "కాకి",
+      "gloss": "crow",
+      "reviewed": true
+    },
+    {
+      "text": "నీళ్ళు",
+      "gloss": "water",
+      "reviewed": true
+    },
+    {
+      "text": "సంచి",
+      "gloss": "bag",
+      "reviewed": true
+    },
+    {
+      "text": "చీమ",
+      "gloss": "ant",
+      "reviewed": true
+    },
+    {
+      "text": "విమానం",
+      "gloss": "aeroplane",
+      "reviewed": true
+    },
+    {
+      "text": "పాము",
+      "gloss": "snake",
+      "reviewed": true
+    },
+    {
+      "text": "మూడు",
+      "gloss": "three",
+      "reviewed": true
+    },
+    {
+      "text": "దూడ",
+      "gloss": "calf",
+      "reviewed": true
+    },
+    {
+      "text": "ఇటుక",
+      "gloss": "brick",
+      "reviewed": true
+    },
+    {
+      "text": "ఎలుక",
+      "gloss": "mouse",
+      "reviewed": true
+    },
+    {
+      "text": "ఐదు",
+      "gloss": "five",
+      "reviewed": true
+    },
+    {
+      "text": "తేనెటీగ",
+      "gloss": "honeybee",
+      "reviewed": true
+    },
+    {
+      "text": "మేక",
+      "gloss": "goat",
+      "reviewed": true
+    },
+    {
+      "text": "నెమలి",
+      "gloss": "peacock",
+      "reviewed": true
+    },
+    {
+      "text": "కోతి",
+      "gloss": "monkey",
+      "reviewed": true
+    },
+    {
+      "text": "గొడుగు",
+      "gloss": "umbrella",
+      "reviewed": true
+    },
+    {
+      "text": "సైకిలు",
+      "gloss": "bicycle",
+      "reviewed": true
+    },
+    {
+      "text": "జింక",
+      "gloss": "deer",
+      "reviewed": true
+    },
+    {
+      "text": "సింహం",
+      "gloss": "lion",
+      "reviewed": true
+    },
+    {
+      "text": "నీ",
+      "gloss": "your",
+      "heart": true,
+      "reviewed": true
+    },
+    {
+      "text": "కాదు",
+      "gloss": "is not",
+      "heart": true,
+      "reviewed": true
+    }
+  ]
+}

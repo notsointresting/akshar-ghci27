@@ -1,0 +1,218 @@
+{
+  "id": "ap-textbook-placeholder",
+  "name": "Telangana SCERT Class 1 textbook order (జాబిలి - 1)",
+  "status": "draft",
+  "source": "జాబిలి - 1, తెలుగు వాచకం, ఒకటో తరగతి; Telangana SCERT, 2019 impression, 2019–20 distribution (first published 2015), printed pp. 16–139 (PDF pp. 26–149); checked against the book by a Telugu speaker on the team.",
+  "notes": "All 25 lessons checked by a Telugu speaker on the team. Visarga has no separate lesson heading in this book; sunna (M:ం) is taught in Lesson 2. Lesson 25 teaches the cluster క్ష (క్ + ష); because C:క is taught in Lesson 2, the new engine part key is H:ష (which permits ష-vattu generally, not only క్ష). Confirm whether to restrict practice to క్ష only.",
+  "steps": [
+    {
+      "step": 1,
+      "label": "Lesson 1 (p. 16): త బ ల",
+      "parts": [
+        "C:త",
+        "C:బ",
+        "C:ల"
+      ]
+    },
+    {
+      "step": 2,
+      "label": "Lesson 2 (p. 21): క జ ర ◌ం",
+      "parts": [
+        "C:క",
+        "C:జ",
+        "C:ర",
+        "M:ం"
+      ]
+    },
+    {
+      "step": 3,
+      "label": "Lesson 3 (p. 26): ఆ ట",
+      "parts": [
+        "V:ఆ",
+        "C:ట"
+      ]
+    },
+    {
+      "step": 4,
+      "label": "Lesson 4 (p. 32): ఉ గ",
+      "parts": [
+        "V:ఉ",
+        "C:గ"
+      ]
+    },
+    {
+      "step": 5,
+      "label": "Lesson 5 (p. 37): శ న",
+      "parts": [
+        "C:శ",
+        "C:న"
+      ]
+    },
+    {
+      "step": 6,
+      "label": "Lesson 6 (p. 42): అ ప",
+      "parts": [
+        "V:అ",
+        "C:ప"
+      ]
+    },
+    {
+      "step": 7,
+      "label": "Lesson 7 (p. 47): స వ",
+      "parts": [
+        "C:స",
+        "C:వ"
+      ]
+    },
+    {
+      "step": 8,
+      "label": "Lesson 8 (p. 52): ఊ డ",
+      "parts": [
+        "V:ఊ",
+        "C:డ"
+      ]
+    },
+    {
+      "step": 9,
+      "label": "Lesson 9 (p. 57): ద",
+      "parts": [
+        "C:ద"
+      ]
+    },
+    {
+      "step": 10,
+      "label": "Lesson 10 (p. 62): ఈ",
+      "parts": [
+        "V:ఈ"
+      ]
+    },
+    {
+      "step": 11,
+      "label": "Lesson 11 (p. 67): మ చ",
+      "parts": [
+        "C:మ",
+        "C:చ"
+      ]
+    },
+    {
+      "step": 12,
+      "label": "Lesson 12 (p. 72): ఒ ఓ ఔ",
+      "parts": [
+        "V:ఒ",
+        "V:ఓ",
+        "V:ఔ"
+      ]
+    },
+    {
+      "step": 13,
+      "label": "Lesson 13 (p. 76): య ◌ా",
+      "parts": [
+        "C:య",
+        "S:ా"
+      ]
+    },
+    {
+      "step": 14,
+      "label": "Lesson 14 (p. 81): ◌ి ◌ీ",
+      "parts": [
+        "S:ి",
+        "S:ీ"
+      ]
+    },
+    {
+      "step": 15,
+      "label": "Lesson 15 (p. 86): ◌ు ◌ూ",
+      "parts": [
+        "S:ు",
+        "S:ూ"
+      ]
+    },
+    {
+      "step": 16,
+      "label": "Lesson 16 (p. 91): ఇ",
+      "parts": [
+        "V:ఇ"
+      ]
+    },
+    {
+      "step": 17,
+      "label": "Lesson 17 (p. 96): ఎ ఏ ఐ",
+      "parts": [
+        "V:ఎ",
+        "V:ఏ",
+        "V:ఐ"
+      ]
+    },
+    {
+      "step": 18,
+      "label": "Lesson 18 (p. 101): ◌ె ◌ే",
+      "parts": [
+        "S:ె",
+        "S:ే"
+      ]
+    },
+    {
+      "step": 19,
+      "label": "Lesson 19 (p. 106): ◌ొ ◌ో",
+      "parts": [
+        "S:ొ",
+        "S:ో"
+      ]
+    },
+    {
+      "step": 20,
+      "label": "Lesson 20 (p. 112): ◌ై ◌ౌ",
+      "parts": [
+        "S:ై",
+        "S:ౌ"
+      ]
+    },
+    {
+      "step": 21,
+      "label": "Lesson 21 (p. 117): ణ ళ హ",
+      "parts": [
+        "C:ణ",
+        "C:ళ",
+        "C:హ"
+      ]
+    },
+    {
+      "step": 22,
+      "label": "Lesson 22 (p. 123): ఖ ఛ ఠ ఢ",
+      "parts": [
+        "C:ఖ",
+        "C:ఛ",
+        "C:ఠ",
+        "C:ఢ"
+      ]
+    },
+    {
+      "step": 23,
+      "label": "Lesson 23 (p. 128): ఋ ఘ ఝ ష ◌ృ",
+      "parts": [
+        "V:ఋ",
+        "C:ఘ",
+        "C:ఝ",
+        "C:ష",
+        "S:ృ"
+      ]
+    },
+    {
+      "step": 24,
+      "label": "Lesson 24 (p. 133): థ ధ ఫ భ",
+      "parts": [
+        "C:థ",
+        "C:ధ",
+        "C:ఫ",
+        "C:భ"
+      ]
+    },
+    {
+      "step": 25,
+      "label": "Lesson 25 (p. 139): క్ష (క్ + ష)",
+      "parts": [
+        "H:ష"
+      ]
+    }
+  ]
+}

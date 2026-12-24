@@ -1,0 +1,21 @@
+# Local Supabase stack (supabase start). Hosted project settings are in README.
+project_id = "akshara"
+
+[db]
+port = 54322
+major_version = 17
+
+[auth]
+site_url = "http://localhost:3000"
+additional_redirect_urls = ["http://localhost:3000/auth/callback"]
+enable_signup = true
+
+[auth.email]
+enable_signup = true
+enable_confirmations = false
+otp_length = 6
+otp_expiry = 3600
+
+[db.seed]
+enabled = true
+sql_paths = ["./seed.sql"]
