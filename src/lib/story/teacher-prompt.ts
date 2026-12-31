@@ -1,5 +1,5 @@
 /**
- * The story-writer instructions Sensei asked for. The grade lengths and output format of the
+ * The story-writer instructions. The grade lengths and output format of the
  * original are left out: each writer here has its own JSON shape and sentence count.
  */
 export const TEACHER_PROMPT = `You are an expert Telugu primary school teacher and children's

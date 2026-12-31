@@ -1,5 +1,5 @@
 /**
- * Stories the TEACHER reads aloud. Sensei's full writer prompt, with no letter limit, so these
+ * Stories the TEACHER reads aloud. The full writer prompt, with no letter limit, so these
  * are NOT decodable and must never be shown as a child's reading story.
  */
 import { StoryParseError } from "./parse";
