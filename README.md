@@ -4,7 +4,7 @@
 
 Built for the GHCI 27 Hackathon, Round 2, problem statement 2 (Accessible Learning).
 
-Try it, no sign-in needed: **https://akshar-gilt.vercel.app/lesson**. Open the first lesson (the tiger) and press "Approve and open the board".
+Try it, no sign-in needed: **https://akshar-ghci27.vercel.app/lesson**. Open the first lesson (the tiger) and press "Approve and open the board".
 
 ## The idea
 
